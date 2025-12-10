@@ -1,0 +1,35 @@
+p1{
+    color:blueviolet;background-color: aqua;
+}
+table{
+    width:70px;
+    border-collapse:collapse;
+}
+th,td{
+    border:1px solid;
+    width:200px;
+    height:30px;
+}
+th{
+    color:black;
+}
+tr,td,th{
+    text-align:center;
+}
+ h1{
+    color:blue;
+}
+    
+#name{
+    color:red;
+}
+
+.name2{
+    color:black;
+    background-color:green;
+}
+       
+h3{
+    color:white;
+    background-color:black;
+}
